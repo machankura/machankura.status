@@ -1,7 +1,7 @@
 url: $MACHANKURA_WEB_SERVICE_HTTP_ENDPOINT
 status: down
 code: 502
-responseTime: 626
-lastUpdated: 2026-12-24T02:58:42.712Z
+responseTime: 740
+lastUpdated: 2026-12-25T02:51:14.762Z
 startTime: 2024-07-18T19:30:11.045Z
 generator: Upptime <https://github.com/upptime/upptime>
